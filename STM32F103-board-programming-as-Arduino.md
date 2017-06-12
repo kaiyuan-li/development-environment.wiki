@@ -1,0 +1,3 @@
+The STM32F103 board is very cheap an can be bought from [TaoBao](https://world.taobao.com/item/531500780221.htm?fromSite=main&spm=a1z09.2.0.0.mU2Bwi&_u=c60bmhe3973).
+
+To get it work with Arduino (avoid playing it with STlink and keil). However, to start, a UART-USB part CP2102 should be used. Then follow the link in this [YouTube page](https://www.youtube.com/watch?v=Ze6q6NidS5w&t=129s) and all can be done.
